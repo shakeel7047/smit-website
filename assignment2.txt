@@ -1,0 +1,23 @@
+image:img:src=>alt
+figcaption
+figure:
+
+img=>align=>attrbuite=>left,right,top,bottom,middle
+
+hosting: github : hosting
+
+Website:
+Home=>,about,Service(),contact(whatsapp,email,facebook,linkedin)(FORM),gallery(images)
+
+IMAGE,SLIDERS
+h1 WEATHER PRODUCTS=>IMAGE
+
+
+
+
+
+
+aMAZAING sLIDER:
+ 
+
+amzing
